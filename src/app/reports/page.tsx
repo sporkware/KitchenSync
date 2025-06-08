@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState, useEffect, useMemo } from 'react';
@@ -113,7 +114,6 @@ export default function ReportsPage() {
       </div>
     );
   }
-
 
   return (
     <div className="space-y-6">
