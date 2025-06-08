@@ -1,0 +1,5 @@
+This is a placeholder for order-alert.mp3. Please replace this with an actual MP3 file.
+For example, you can use a simple bell sound or a short notification chime.
+Ensure the file is placed in the `public/sounds/` directory.
+A common approach is to find a royalty-free sound effect online.
+The application code in `src/app/page.tsx` refers to `/sounds/order-alert.mp3`.
