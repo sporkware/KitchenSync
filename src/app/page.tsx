@@ -118,7 +118,7 @@ export default function OrderQueuePage() {
     if (filterStatus === "all") {
       return true;
     }
-    return order.status.toLowerCase().replace(' ', '-') === filterStatus.toLowerCase().replace(' ', '-');
+    return order.status === filterStatus;
   });
 
 
